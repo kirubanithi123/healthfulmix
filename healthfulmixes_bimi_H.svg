@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     version="1.2"
+     baseProfile="tiny"
+     width="256" height="256"
+     viewBox="0 0 256 256"
+     role="img"
+     aria-labelledby="title desc">
+  <title id="title">Healthful Mixes Logo - H Letter</title>
+  <desc id="desc">White geometric H on a green background for HealthfulMixes BIMI</desc>
+
+  <!-- Circle background -->
+  <circle cx="128" cy="128" r="128" fill="#2b8a3e" />
+
+  <!-- Geometric H Path (solid, no fonts) -->
+  <path d="
+      M80 72 
+      L80 200 
+      L112 200 
+      L112 144 
+      L144 144 
+      L144 200 
+      L176 200 
+      L176 72 
+      L144 72 
+      L144 112 
+      L112 112 
+      L112 72 Z"
+        fill="#ffffff" />
+</svg>
